@@ -1,0 +1,21 @@
+RIYADH AUTO CARE: WEBSITE PROJECT REPORT
+
+The Riyadh Auto Care website is designed to provide customers with simple information about car washing services and an easy way to request a booking. The website uses a consistent header on its pages. The header includes the Riyadh Auto Care logo, the business name, and a navigation menu linking Home, Services, Gallery, Prices, Booking, and Contact.
+
+The Prices page presents a table of car-care services and their prices in Saudi Riyals. Customers can compare options such as exterior washing, interior cleaning, full washing, engine cleaning, waxing and polishing, and deep cleaning.
+
+The Booking page contains a form for the customer's name, phone number, car type, booking date, and selected service. JavaScript displays a thank-you message after the form is submitted. The form is a demonstration and does not send customer information to a server.
+
+The Contact page includes an email link, a Google Maps view of Riyadh, a car-wash video embedded from YouTube, and an external YouTube link. The shared CSS file styles the pages. The JavaScript file displays the current date on the Home page, and the Gallery page enlarges a picture when the mouse moves over it.
+
+Target audience: car owners in Riyadh, such as families, students and working people.
+
+Home page: shows today's date using JavaScript, a short welcome, three featured services with pictures, and a link to the Booking page.
+
+Services page: lists washing, detailing, polishing and protection in a styled bulleted list. It has a short Arabic welcome that is aligned to the right, and a numbered list of the steps of a visit.
+
+Gallery page: shows before and after pictures of cars. The pictures have rounded corners and get bigger when the mouse moves over them, using JavaScript.
+
+Design: all pages use one external CSS file. The colors are dark green, light green and turquoise. Green is the color of the Saudi flag and turquoise is the color of water. The background is a two-color gradient from light green to light turquoise. The text color is dark gray and the font is Verdana, size 16px. The business name is written in capital letters with a text shadow.
+
+The project uses HTML for page structure, CSS for design, and JavaScript for basic interactive features. Together, these pages provide a simple and user-friendly car-wash website prototype.
